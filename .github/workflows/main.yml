@@ -17,7 +17,7 @@ jobs:
       - name: Setup Python Version
         uses: actions/setup-python@v7
         with:
-          python-version: 3.9
+          python-version: 3.12
           cache: 'pip' # caching pip dependencies
       - run: pip install -r requirements.txt
 
